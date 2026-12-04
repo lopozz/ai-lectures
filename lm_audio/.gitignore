@@ -1,0 +1,5 @@
+*wav
+*json
+data/
+audio_out/
+unsloth_compiled_cache/
